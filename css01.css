@@ -9,14 +9,14 @@ and open the template in the editor.
 */
 
 body {
-  background-image: url("../img/hpbd.jpg");
+  background-image: url("hpbd.jpg");
   background-size: 100%;
   background-repeat: repeat-y;
   font-family: "Fredoka One", cursive;
   color: white;
 }
 .img_banner_hpbd { 
-  background-image: url("../img/3d28ae425248a05544665dd53400f52e.jpg");
+  background-image: url("3d28ae425248a05544665dd53400f52e.jpg");
   background-repeat: no-repeat;
   background-position: left center;
   background-size: auto;
